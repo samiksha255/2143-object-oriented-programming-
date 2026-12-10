@@ -7,10 +7,11 @@
 - Semester: Fall 2026
 
 - GitHub: samiksha255
+- email-sneupane0615@my.msutexas.edu
 
 ## My Photo
 
-![My Photo](images/me.jpg)
+<img src="images/90831155-5e2d-4bf3-a680-b2d62968e1a6.jpg" width="200">
 
 ## Assignments
 
